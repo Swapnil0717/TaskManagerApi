@@ -49,7 +49,7 @@ A production-ready backend system for managing tasks with secure authentication,
 ---
 
 ## Project Structure
-
+```bash
 
 src/
 │
@@ -87,7 +87,7 @@ src/
 prisma/
 ├── schema.prisma
 └── migrations/
-
+```
 
 ---
 
